@@ -73,6 +73,18 @@ title: Software
     <ul>
 
         <li>
+            <x-callouts.humm-banner
+                x-show="matchesSearchCriteria('humm binaural beats brainwave brainwaves soundscape soundscapes meditation focus sleep wake dream audio mobile app ios android iphone nativephp')"
+            />
+        </li>
+
+        <li>
+            <x-callouts.grand-crank-auto-banner
+                x-show="matchesSearchCriteria('grand crank auto gca playdate game 1-bit open world crime sandbox crank trailer coming soon')"
+            />
+        </li>
+
+        <li>
             <x-callouts.devkeepr-banner
                 x-show="matchesSearchCriteria('devkeepr projects one home terminals scripts dependencies workflow monitor hibernation disk space git sync development tool native app')"
             />
